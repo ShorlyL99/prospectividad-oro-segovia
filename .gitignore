@@ -1,0 +1,5 @@
+.venv/
+.venv-wsl/
+__pycache__/
+# insumos descargados (37 MB); se regeneran con descargar.py
+datos/
